@@ -9,6 +9,7 @@
     "url": "https://github.com/vburojevic/bb-plugin-pets"
   },
   "scripts": {
+    "typecheck": "tsc --noEmit",
     "test": "node --experimental-strip-types --test test/*.test.ts"
   },
   "engines": {
