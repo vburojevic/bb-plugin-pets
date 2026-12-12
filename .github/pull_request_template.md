@@ -21,6 +21,7 @@ For Pets, capture the pet on the composer, its moves and the Pets panel, in ligh
 
 ## How it was tested
 
+- [ ] `npm run typecheck`
 - [ ] `npm test`
 - [ ] Tried in a real bb (a dev instance, not the bb you work in)
 - bb version: <!-- bb --version -->
